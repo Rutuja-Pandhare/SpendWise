@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "moongose": "^1.0.0"
+  }
+}
